@@ -23,7 +23,8 @@ c) Mostra quantes preguntes ha contestat correctament, quantes ha contestat inco
 d) Calcula i mostra la nota obtinguda. Si la nota ix negativa, serà 0. Usa la següent equació:
 
 nota = (n_correctes - 0.33 \* n_incorrectes) / n_total.
-Exercici V5
+
+**Exercici V5**
 Un sistema ha de controlar un conjunt d'usuaris que s'autentiquen amb nom i contrasenya. Només cal emmagatzemar i comprovar aquestes dades, sense xifrar.
 
 a) Declara i inicialitza dos vectors paral·lels amb 5 noms d'usuari i les seues contrasenyes. Genera les contrasenyes com a un conjunt aleatori d'enters.
