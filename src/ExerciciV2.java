@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class exerciciV2 {
+public class ExerciciV2 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int n = 0;
@@ -19,11 +19,14 @@ public class exerciciV2 {
             System.out.print("Introduixca parula:       ");
             paraules[i] = sc.nextLine();
 
-            char letra = Character.toLowerCase(paraules[i].charAt(0));// Pasamos a minusculas la posicion 0 de la palabra de la iteracion por si estuviera en mayuscula y asi no da fallo.
+            char letra = Character.toLowerCase(paraules[i].charAt(0));// Pasamos a minusculas la posicion 0 de la
+                                                                      // palabra de la iteracion por si estuviera en
+                                                                      // mayuscula y asi no da fallo.
 
             for (char vocal : vocales) { // OJO!! deben de ser del mismo tipo
                 if (letra == vocal) {
-                    conVocal[i] = paraules[i];// Copiamos a otro vector las palabras con vocales(ojo que la que no leven vocal dara null).
+                    conVocal[i] = paraules[i];// Copiamos a otro vector las palabras con vocales(ojo que la que no leven
+                                              // vocal dara null).
                 }
             }
         }
@@ -39,6 +42,6 @@ public class exerciciV2 {
             }
         }
         System.out.println("La paraula mes gran es " + paraulaGran + " y te " + paraulaGran.length() + " caracteres.");
-        sc.close();    
+        sc.close();
     }
 }

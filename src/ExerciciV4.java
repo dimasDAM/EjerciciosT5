@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class exerciciV4 {
+public class ExerciciV4 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

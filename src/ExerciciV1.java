@@ -1,4 +1,4 @@
-public class exerciciV1 {
+public class ExerciciV1 {
     public static void main(String[] args) throws Exception {
         int negatiu = 0;
         int positiu = 0;
