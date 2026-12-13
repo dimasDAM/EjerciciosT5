@@ -60,7 +60,10 @@ En una carpeta hi ha diversos noms de fitxer. Cal analitzar-los per identificar 
 
 a) Desa 8 noms de fitxer (amb extensió) en un vector de String. Mostra'ls.
 b) Mostra aquells que no tenen extensió.
-c) Mostra aquells noms que acaben en ".txt". d) Mostra quins noms contenen espais. e) Canvia tots els noms perquè estiguen en minúscules. f) Mostra només els noms dels fitxers sense l'extensió.
+c) Mostra aquells noms que acaben en ".txt".
+d) Mostra quins noms contenen espais.
+e) Canvia tots els noms perquè estiguen en minúscules.
+f) Mostra només els noms dels fitxers sense l'extensió.
 
 **Exercici S3**
 
