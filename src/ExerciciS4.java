@@ -55,7 +55,7 @@ public class ExerciciS4 {
             }
         }
 
-        // Mostrar dominios (bloque nuevo añadido abajo)
+        // Mostrar dominios
         System.out.println("\nDominios de los correos:\n "); // muestro dominios
         for (int i = 0; i < dominio.length; i++) {
             System.out.println("El dominio de " + email[i] + " es " + dominio[i] + ".");
