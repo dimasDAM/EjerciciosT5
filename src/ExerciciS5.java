@@ -36,7 +36,7 @@ public class ExerciciS5 {
                     nombre[i] = nombre[i] + letraAzar; // añadimos carácter hasta medida minima
                 }
 
-                while (nombre[i].length() > 12) { // si el nombre el largo
+                if (nombre[i].length() > 12) { // si el nombre el largo
                     nuevoValido[i] = nombre[i].substring(0, 12); // lo recortamos a la medida maxima
                     nombre[i] = nuevoValido[i];
                     valido[i] = nombre[i];
